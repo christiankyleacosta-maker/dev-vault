@@ -7,6 +7,19 @@ public class Account {
 	private int idNumber;
 	private double salary, grades;
 	
+	public Account(String name, String department, String section, String position, int idNumber, double digit){
+		this.name = name;
+		this.department = department;
+		this.section = section;
+		this.position = position;
+		this.idNumber = idNumber;
+		if(position.equalsIgnoreCase("Teacher")) {
+			salary = digit;
+		}else if(position.equalsIgnoreCase("Student")) {
+			grades = digit;
+		}
+	}
+	
 	public void setName(String name){
 		this.name = name;
 	}
@@ -62,6 +75,5 @@ public class Account {
 	public String getPosition() {
 		return position;
 	}
-	
 	
 }
